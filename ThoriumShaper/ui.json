@@ -1,0 +1,56 @@
+{
+  "kit": "mpc-red",
+  "qlinkGroups": "columns",
+  "style": {
+    "background": "ff0e131a",
+    "accent": "ff00d4ff",
+    "text": "ffffffff",
+    "muted": "ff4a5b6e"
+  },
+  "pages": [
+    {
+      "name": "MAIN",
+      "background": "main_bg.png",
+      "controls": [
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Shape", "widget": "knob" },
+        { "param": "Attack", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+        { "param": "Input", "widget": "fader" },
+        { "param": "Depth", "widget": "fader" },
+        { "param": "Hold", "widget": "knob" },
+        { "param": "Gain", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Reduction", "widget": "fader" },
+        { "param": "Rel Slope", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Release", "widget": "knob" },
+        { "widget": "empty" },
+        { "param": "Output", "widget": "fader" }
+      ]
+    },
+    {
+      "name": "INPUT/TRIG",
+      "background": "input_trig_bg.png",
+      "controls": [
+        { "param": "Input 1", "widget": "knob" },
+        { "param": "Input 2", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Vel Sens 1", "widget": "knob" },
+        { "param": "Vel Sens 2", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Trig Acum 1", "widget": "knob" },
+        { "param": "Trig Acum 2", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Midi Trig 1", "widget": "fader" },
+        { "param": "Midi Trig 2", "widget": "fader" },
+        { "widget": "empty" },
+        { "widget": "empty" }
+      ]
+    }
+  ]
+}
