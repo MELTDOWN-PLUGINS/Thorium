@@ -1,0 +1,6 @@
+{
+  "device": "MPC Live",
+  "os": "3.10.1",
+  "arch": "aarch64",
+  "notes": "Verified running 12+ simultaneous instances (8 submixes + 4 return buses) with negligible CPU load."
+}
